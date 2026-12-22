@@ -1,0 +1,1 @@
+import"./chunks/vue-i18n.DJGm4bLR.js";import{J as e,N as t,S as n,t as r}from"./framework.CsUH8Ub6.js";t();var i={},a={class:`yun-ad-board`,"aria-hidden":`true`},o=r(i,[[`render`,function(t,r){return e(),n(`span`,a)}]]);export{o as t};

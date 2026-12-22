@@ -1,0 +1,1 @@
+import"./chunks/vue-i18n.DJGm4bLR.js";import{$ as e,J as t,N as n,b as r,t as i}from"./framework.CsUH8Ub6.js";n();var a=i({},[[`render`,function(n,i){let a=e(`RouterView`);return t(),r(a)}]]);export{a as default};

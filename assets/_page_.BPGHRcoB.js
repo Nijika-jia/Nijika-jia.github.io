@@ -1,0 +1,1 @@
+import{t as e}from"./YunPostList.DocNJNnP.js";import"./chunks/vue-i18n.DJGm4bLR.js";import{t}from"./route-block.ChiJXsfH.js";import{J as n,N as r,b as i,t as a}from"./framework.CsUH8Ub6.js";r();var o={};typeof t==`function`&&t(o);var s=a(o,[[`render`,function(t,r){let a=e;return n(),i(a)}]]);export{s as default};
